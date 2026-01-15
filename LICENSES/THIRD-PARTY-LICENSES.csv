@@ -1,0 +1,12 @@
+github.com/ALTree/bigfloat,https://github.com/ALTree/bigfloat/blob/38c8b72a9924/LICENSE.md,MIT
+github.com/davecgh/go-spew/spew,https://github.com/davecgh/go-spew/blob/v1.1.1/LICENSE,ISC
+github.com/golang/freetype,https://github.com/golang/freetype/blob/master/licenses/ftl.txt,BSD-style
+github.com/google/go-cmp/cmp,https://github.com/google/go-cmp/blob/v0.6.0/LICENSE,BSD-3-Clause
+github.com/pmezard/go-difflib/difflib,https://github.com/pmezard/go-difflib/blob/v1.0.0/LICENSE,BSD-3-Clause
+github.com/stretchr/testify,https://github.com/stretchr/testify/blob/v1.8.0/LICENSE,MIT
+github.com/tuneinsight/lattigo/v6,https://github.com/tuneinsight/lattigo/blob/v6.1.1/LICENSE,Apache-2.0
+github.com/wcharczuk/go-chart/v2,https://github.com/wcharczuk/go-chart/blob/v2.1.2/LICENSE,MIT
+golang.org/x/crypto/blake2b,https://cs.opensource.google/go/x/crypto/+/v0.23.0:LICENSE,BSD-3-Clause
+golang.org/x/exp/constraints,https://cs.opensource.google/go/x/exp/+/10a50721:LICENSE,BSD-3-Clause
+golang.org/x/image,https://cs.opensource.google/go/x/image/+/v0.18.0:LICENSE,BSD-3-Clause
+gopkg.in/yaml.v3,https://github.com/go-yaml/yaml/blob/v3.0.1/LICENSE,MIT
